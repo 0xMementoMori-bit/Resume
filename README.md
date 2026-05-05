@@ -16,3 +16,5 @@ Static personal website for GitHub Pages.
 5. Select `main` and `/ (root)`.
 
 GitHub Pages will publish the site from the root of the repository because `index.html` is already in place.
+
+Last updated to retrigger GitHub Pages deployment.
